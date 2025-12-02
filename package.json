@@ -1,0 +1,25 @@
+{
+  "name": "openparallel",
+  "version": "0.1.0",
+  "description": "OpenParallel - Branchless Solidity library for parallel execution engines",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "solidity",
+    "ethereum",
+    "smart-contracts",
+    "branchless",
+    "parallel-execution"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
+
